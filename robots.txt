@@ -1,0 +1,7 @@
+# slabsframework.github.io: host-root robots.txt for every slabsframework project site.
+# All crawlers are allowed, including AI search, retrieval, and training crawlers.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://slabsframework.github.io/slabs/sitemap.xml
