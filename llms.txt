@@ -1,0 +1,16 @@
+# Slabs
+
+> Slabs (`slabs-framework` on crates.io, CLI `slabs-cli`) is an MIT-licensed, full-stack Rust web framework for humans and AI agents. Every HTTP endpoint lives in one self-contained file with its own types, raw SQL, transaction boundary, and tests, discovered at compile time, with zero Node.js.
+
+This host serves the Slabs project site under `/slabs/`. The files linked below carry the current release, key facts, and the full documentation.
+
+## Primary Links
+
+- [Slabs llms.txt](https://slabsframework.github.io/slabs/llms.txt): Key facts, current release, quickstart, and links to the core guides as raw Markdown.
+- [Documentation index (llms.txt)](https://slabsframework.github.io/slabs/docs/llms.txt): Every documentation page as raw Markdown.
+- [Full documentation (llms-full.txt)](https://slabsframework.github.io/slabs/docs/llms-full.txt): The entire documentation in one Markdown file.
+- [Homepage](https://slabsframework.github.io/slabs/): Product overview, code examples, comparison, FAQ, and quickstart.
+- [Documentation](https://slabsframework.github.io/slabs/docs/): Guides, tutorials, and reference.
+- [GitHub repository](https://github.com/slabsframework/slabs): Framework source, CLI, and bundled agent skills.
+- [Reference applications](https://github.com/slabsframework/reference-apps): Beacon, Campfire, Fizzy, and Writebook, built with Slabs.
+- [slabs-framework on crates.io](https://crates.io/crates/slabs-framework): Published Rust library crate.

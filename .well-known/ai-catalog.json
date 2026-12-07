@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "name": "Slabs",
+  "alternate_name": "slabs-framework",
+  "description": "MIT-licensed full-stack Rust web framework for humans and AI agents. The project catalog under /slabs/ lists the current release and every resource.",
+  "homepage": "https://slabsframework.github.io/slabs/",
+  "repository": "https://github.com/slabsframework/slabs",
+  "license": "MIT",
+  "resources": [
+    {
+      "type": "ai-catalog",
+      "name": "Slabs Project AI Catalog",
+      "url": "https://slabsframework.github.io/slabs/.well-known/ai-catalog.json",
+      "media_type": "application/json"
+    },
+    {
+      "type": "llms-txt",
+      "name": "Slabs llms.txt",
+      "url": "https://slabsframework.github.io/slabs/llms.txt",
+      "media_type": "text/markdown"
+    },
+    {
+      "type": "llms-txt",
+      "name": "Slabs Docs Index (llms.txt)",
+      "url": "https://slabsframework.github.io/slabs/docs/llms.txt",
+      "media_type": "text/markdown"
+    },
+    {
+      "type": "llms-full-txt",
+      "name": "Slabs Full Documentation Handbook",
+      "url": "https://slabsframework.github.io/slabs/docs/llms-full.txt",
+      "media_type": "text/markdown"
+    },
+    {
+      "type": "sitemap",
+      "name": "Slabs XML Sitemap",
+      "url": "https://slabsframework.github.io/slabs/sitemap.xml",
+      "media_type": "application/xml"
+    }
+  ]
+}
